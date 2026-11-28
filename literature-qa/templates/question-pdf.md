@@ -90,6 +90,51 @@ General knowledge may be added when needed to connect the logic, provide necessa
 
 Do not use general knowledge to replace evidence that should come from the provided papers.
 
+### 6. Save the answer
+
+After answering the user's question, save the complete answer as a Markdown file in:
+
+`<workspace-root>/literature-qa/.temp/`
+
+Create the directory if it does not already exist.
+
+Use a short, descriptive filename that reflects the main topic of the question, followed by a date tag.
+
+Filename conventions:
+
+- Use lowercase letters.
+- Separate words with underscores.
+- Append the current local date in `YYYYMMDD` format.
+- Use the `.md` extension.
+- Avoid generic filenames such as `answer.md` or `summary.md`.
+
+The filename format is:
+
+`<question_topic>_<YYYYMMDD>.md`
+
+For example, for the question:
+
+"In general, what are the different types of continental rifting?"
+
+Use:
+
+`continental_rifting_types_20261127.md`
+
+The Markdown file must contain:
+
+- the original research question;
+- the list of PDF papers considered;
+- the complete answer, including annotations of supporting material;
+- any uncertainties or limitations identified in the answer.
+
+If a file with the same name already exists, insert a numerical suffix before the date tag, such as:
+
+`continental_rifting_types_1_20261127.md`
+
+Do not overwrite existing files.
+
+Report the full path of the generated Markdown file to the user.
+
 #### Annotation of supporting material
 
 For each statement, add the reference to its supporting material in parentheses `()` after the statement.

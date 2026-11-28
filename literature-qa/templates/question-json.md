@@ -148,6 +148,58 @@ At the end, provide:
 
 * names of all the selected pdf files, separated by ",", in one line.
 
+### 8. Save the literature selection
+
+After completing the literature selection, save the complete results as a Markdown file in:
+
+`<workspace-root>/literature-qa/.temp/`
+
+Create the directory if it does not already exist.
+
+Use a short, descriptive filename that reflects the main topic of the research question, followed by a date tag.
+
+Filename conventions:
+
+- Use lowercase letters.
+- Separate words with underscores.
+- Include `literature_selection` to distinguish the output from PDF-based question-answering results.
+- Append the current local date in `YYYYMMDD` format.
+- Use the `.md` extension.
+
+The filename format is:
+
+`<question_topic>_literature_selection_<YYYYMMDD>.md`
+
+For example, for the question:
+
+"In general, what are the different types of continental rifting?"
+
+Use:
+
+`continental_rifting_types_literature_selection_20261127.md`
+
+The Markdown file must contain:
+
+- the original research question;
+- the project name, if specified;
+- the path to the literature summary collection;
+- the requested number of papers;
+- the selected papers, including their original PDF filenames;
+- the reasons for selecting each paper;
+- the specific summarized evidence supporting each selection;
+- the project default references, if applicable, listed separately;
+- any uncertainties or limitations identified during the selection.
+
+At the end of the Markdown file, list the filenames of all selected PDFs, including project default references, separated by `,` on a single line.
+
+If a file with the same name already exists, insert a numerical suffix before the date tag, such as:
+
+`continental_rifting_types_literature_selection_1_20261127.md`
+
+Do not overwrite existing files.
+
+Report the full path of the generated Markdown file to the user.
+
 
 ## Evidence boundaries
 
