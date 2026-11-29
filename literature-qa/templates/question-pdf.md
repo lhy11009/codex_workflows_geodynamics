@@ -161,6 +161,35 @@ If a statement is based on general knowledge rather than the provided papers, ex
 
 Clearly distinguish statements supported by the provided papers from statements added using general knowledge.
 
+#### Markdown and equation formatting
+
+Use standard Markdown formatting for headings, lists, tables, and code blocks.
+
+Use LaTeX notation for all mathematical expressions:
+
+- Use `$...$` for inline mathematical expressions.
+- Use `$$...$$` for standalone equations, with the opening and closing delimiters on separate lines.
+
+For example, an inline expression:
+
+```markdown
+The strain rate is denoted by $\dot{\varepsilon}$.
+```
+
+A standalone equation:
+
+```markdown
+$$
+\sigma = 2\eta\dot{\varepsilon}
+$$
+```
+
+Do not use `\(...\)` or `\[...\]` as mathematical delimiters.
+
+Ensure that all mathematical expressions are compatible with the VS Code Markdown preview.
+
+Follow the same mathematical formatting conventions in Jupyter notebook Markdown cells.
+
 
 
 ## Rules
